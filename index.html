@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>My Blog</title>
+  <style>
+    :root{--max-width:900px;--accent:#2b6cb0}
+    *{box-sizing:border-box}
+    body{font-family:system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;margin:0;color:#111}
+    .container{max-width:var(--max-width);margin:2rem auto;padding:0 1rem}
+    header{display:flex;flex-direction:column;gap:.25rem;margin-bottom:1.5rem}
+    header h1{margin:0;color:var(--accent)}
+    .posts{display:grid;gap:1rem}
+    .post{padding:1rem;border:1px solid #e6e6e6;border-radius:8px;background:#fff}
+    .post h2{margin:.25rem 0}
+    .post a{color:inherit;text-decoration:none}
+    .meta{color:#666;font-size:.9rem}
+    footer{margin:3rem 0 1rem;color:#888;font-size:.9rem;text-align:center}
+    @media(min-width:700px){header{flex-direction:row;justify-content:space-between;align-items:center}}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div>
+        <h1>My Blog</h1>
+        <p class="meta">Thoughts, tutorials, and updates.</p>
+      </div>
+      <nav>
+        <a href="#new-post">New post</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="posts">
+        <article class="post">
+          <h2><a href="posts/first-post.html">First Post</a></h2>
+          <p class="meta">Feb 16, 2026 · <span>3 min read</span></p>
+          <p>Welcome to the first post. <a href="posts/first-post.html">Read more →</a></p>
+        </article>
+
+        <article class="post">
+          <h2><a href="#">Another Post</a></h2>
+          <p class="meta">Jan 05, 2026 · <span>5 min read</span></p>
+          <p>Another short excerpt to show the layout for a list of posts.</p>
+        </article>
+      </section>
+    </main>
+
+    <footer>
+      © 2026 Your Name
+    </footer>
+  </div>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>My First Post</title>
+  <link rel="stylesheet" href="../css/styles.css">
+</head>
+<body>
+
+  <header>
+    <h1>My First Post</h1>
+    <a href="../index.html">← Back to home</a>
+  </header>
+
+  <main>
+    <p>This blog post is written in plain HTML.</p>
+  </main>
+
+</body>
+</html>
+body {
+  font-family: system-ui, sans-serif;
+  max-width: 700px;
+  margin: 40px auto;
+  line-height: 1.6;
+}
